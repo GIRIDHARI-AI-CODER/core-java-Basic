@@ -1,0 +1,6 @@
+interface F
+{
+	int i;
+}
+
+
